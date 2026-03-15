@@ -1,0 +1,18 @@
+{
+    "snyk.advanced.autoSelectOrganization": true,
+    "chat.tools.terminal.autoApprove": {
+        "/^python -m pip show invoice-structurer$/": {
+            "approve": true,
+            "matchCommandLine": true
+        },
+        "/^python -m alembic upgrade head$/": {
+            "approve": true,
+            "matchCommandLine": true
+        },
+        "/^python scripts/smoke_test\\.py$/": {
+            "approve": true,
+            "matchCommandLine": true
+        },
+        "gh": true
+    }
+}

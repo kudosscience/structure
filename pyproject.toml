@@ -1,0 +1,26 @@
+[project]
+name = "invoice-structurer"
+version = "0.1.0"
+description = "Multi-tenant invoice extraction platform (v1 MVP)"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi>=0.116.0",
+  "uvicorn>=0.35.0",
+  "alembic>=1.16.0",
+  "sqlalchemy>=2.0.43",
+  "pydantic>=2.11.0",
+  "pydantic-settings>=2.10.0",
+  "python-multipart>=0.0.20",
+  "boto3>=1.40.0",
+  "httpx>=0.28.0",
+]
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
